@@ -435,6 +435,60 @@ summary:focus-visible { outline: 2px solid var(--gold); }
 .norma { font-size: 13px !important; color: rgba(255,255,255,.45) !important; margin-top: 16px; }
 @media (min-width: 960px) { .mirada, .temas { margin-left: auto; margin-right: auto; } }
 
+
+/* ── REFRESH VISUAL: pulido + estilo informe de analista ── */
+body { counter-reset: sec; line-height: 1.5; }
+.casos-label, .metodo-header, .galeria-label, .contacto-label { counter-increment: sec; display: flex; align-items: center; gap: 12px; font-size: 12px; letter-spacing: 2.5px; margin-bottom: 28px; }
+.casos-label::before, .metodo-header::before, .galeria-label::before, .contacto-label::before { content: "§ " counter(sec, decimal-leading-zero); color: var(--navy); background: var(--gold); padding: 3px 8px; border-radius: 3px; font-weight: 700; letter-spacing: 1px; }
+.casos-label::before, .metodo-header::before, .galeria-label::before, .contacto-label::before { white-space: nowrap; flex-shrink: 0; }
+.casos-label::after, .metodo-header::after, .galeria-label::after, .contacto-label::after { content: ''; flex: 1; max-width: 120px; height: 1px; background: var(--gold); opacity: .35; }
+section h2 { font-size: clamp(28px, 6vw, 42px); letter-spacing: -1.2px; line-height: 1.1; }
+.hero { background-image: linear-gradient(rgba(200,168,75,.045) 1px, transparent 1px), linear-gradient(90deg, rgba(200,168,75,.045) 1px, transparent 1px); background-size: 48px 48px; background-position: -1px -1px; }
+.hero h1 { font-size: clamp(40px, 9.5vw, 72px); }
+.hero-body { font-size: 19px; max-width: 540px; }
+.hero-eyebrow { font-weight: 500; }
+.cta-main { box-shadow: 0 8px 24px rgba(200,168,75,.18); }
+.diferencial { border-top: 1px solid var(--border); border-bottom: 1px solid var(--border); background: linear-gradient(180deg, rgba(200,168,75,.06), rgba(200,168,75,0)); }
+.diferencial blockquote { font-size: clamp(24px, 5vw, 36px); line-height: 1.2; letter-spacing: -.8px; }
+.caso, .paso, .gal-card, .pr-card { transition: background .2s, border-color .2s; }
+.caso:hover { background: rgba(200,168,75,.07); }
+.mirada, .temas, .practicas { max-width: 960px; }
+.mirada { padding-top: 96px; }
+.paso { padding-top: 22px; padding-bottom: 22px; }
+.paso-n { font-size: 15px; }
+summary { padding: 26px 0; }
+summary strong { font-size: 20px; letter-spacing: -.2px; }
+details[open] { background: linear-gradient(90deg, rgba(200,168,75,.05), transparent 70%); }
+details[open] summary { padding-left: 14px; border-left: 2px solid var(--gold); }
+details[open] .tema-body { padding-left: 14px; }
+.tema-body h4::before { content: '▸ '; opacity: .7; }
+.norma { border-left: 2px solid var(--border); padding-left: 12px; font-family: 'Red Hat Mono', monospace; font-size: 12.5px !important; line-height: 1.6; }
+
+/* ── BUENAS PRÁCTICAS POR PÚBLICO ── */
+.practicas { padding: 0 28px 88px; }
+.practicas h2 { margin-bottom: 18px; }
+.practicas > p { font-size: 17px; line-height: 1.65; color: rgba(255,255,255,.7); margin-bottom: 36px; max-width: 640px; }
+.pr-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+.pr-card { border: 1px solid var(--border); border-radius: 14px; padding: 26px 22px; background: rgba(255,255,255,.02); display: flex; flex-direction: column; }
+.pr-card:hover { border-color: rgba(200,168,75,.5); background: rgba(200,168,75,.04); }
+.pr-tag { font-family: 'Red Hat Mono', monospace; font-size: 12px; letter-spacing: 2px; text-transform: uppercase; color: var(--gold); margin-bottom: 8px; }
+.pr-card h3 { font-size: 22px; line-height: 1.2; letter-spacing: -.4px; margin-bottom: 8px; }
+.pr-card .pr-sub { font-size: 14.5px; line-height: 1.55; color: var(--muted); margin-bottom: 18px; }
+.pr-card ul { list-style: none; display: grid; gap: 12px; }
+.pr-card li { position: relative; padding-left: 26px; font-size: 15.5px; line-height: 1.55; color: rgba(255,255,255,.85); }
+.pr-card li::before { content: '✓'; position: absolute; left: 0; top: 0; color: var(--navy); background: var(--gold); width: 18px; height: 18px; border-radius: 50%; font-size: 11px; font-weight: 900; display: flex; align-items: center; justify-content: center; margin-top: 3px; }
+.pr-card .pr-q { margin-top: 20px; padding-top: 16px; border-top: 1px dashed var(--border); font-size: 14.5px; line-height: 1.5; color: var(--white); font-weight: 700; }
+.pr-card .pr-q span { display: block; font-family: 'Red Hat Mono', monospace; font-size: 11px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 4px; font-weight: 500; }
+.hora { margin-top: 32px; border: 1px solid var(--gold); border-radius: 14px; padding: 28px 24px; background: linear-gradient(135deg, rgba(200,168,75,.1), rgba(200,168,75,.02)); }
+.hora h3 { font-size: 22px; letter-spacing: -.4px; margin-bottom: 6px; }
+.hora > p { font-size: 15.5px; line-height: 1.6; color: rgba(255,255,255,.75); margin-bottom: 18px; max-width: 620px; }
+.hora ol { list-style: none; counter-reset: h; display: grid; grid-template-columns: repeat(2, 1fr); gap: 12px 28px; }
+.hora li { counter-increment: h; position: relative; padding-left: 38px; font-size: 15.5px; line-height: 1.55; color: rgba(255,255,255,.88); }
+.hora li::before { content: counter(h, decimal-leading-zero); position: absolute; left: 0; top: 0; font-family: 'Red Hat Mono', monospace; color: var(--gold); font-size: 14px; }
+.hora .norma { margin-top: 18px; }
+@media (max-width: 860px) { .pr-grid { grid-template-columns: 1fr; } .hora ol { grid-template-columns: 1fr; } }
+@media (prefers-reduced-motion: reduce) { html { scroll-behavior: auto; } * { transition: none !important; } }
+
 /* ── RESPONSIVE ── */
 @media (max-width: 500px) {
 .casos-grid { grid-template-columns: 1fr; }
@@ -470,6 +524,7 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 <div class="hero-ctas">
 <a href="#contacto" class="cta-main">Pedir revisión técnica</a>
 <a href="#temas" class="cta-ghost">¿Qué puede pasarte? ↓</a>
+<a href="#practicas" class="cta-ghost">Buenas prácticas ↓</a>
 </div>
 </section>
 
@@ -693,6 +748,70 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 </div>
 </details>
 <p class="norma">Contenido informativo. El alcance de cada cobertura depende de las condiciones de la póliza contratada.</p>
+</section>
+
+<!-- BUENAS PRÁCTICAS POR PÚBLICO -->
+<section class="practicas" id="practicas">
+<div class="casos-label">Buenas prácticas por tipo de cliente</div>
+<h2>Lo que podés hacer<br>antes de que pase.</h2>
+<p>Medidas concretas, ordenadas por quién sos. Ninguna reemplaza el análisis de tu caso, pero todas reducen el daño y mejoran tu posición el día que haya que reclamar.</p>
+<div class="pr-grid">
+<article class="pr-card">
+<div class="pr-tag">Consorcios</div>
+<h3>Administradores y consejos</h3>
+<p class="pr-sub">El seguro integral es obligatorio, pero la ley no fija una suma: la decide la asamblea.</p>
+<ul>
+<li>Pedí el valor de reposición del inmueble y actualizá la suma en cada renovación, no solo cuando venza.</li>
+<li>Llevá a la asamblea las sumas y los límites, no solo el precio.</li>
+<li>Verificá si los copropietarios son terceros frente al consorcio y qué excluye la póliza en cocheras y sala de máquinas.</li>
+<li>Exigí a contratistas certificado vigente de ART y de responsabilidad civil antes de que empiecen una obra.</li>
+<li>Avisá por escrito a la aseguradora obras, cargadores de autos eléctricos o paneles solares, y guardá la respuesta.</li>
+<li>Mantené registro de mantenimiento de ascensores, matafuegos, tableros y tanques.</li>
+</ul>
+<div class="pr-q"><span>Preguntate</span>¿La asamblea sabe qué parte del riesgo está reteniendo?</div>
+</article>
+<article class="pr-card">
+<div class="pr-tag">Comercios</div>
+<h3>Locales y negocios de barrio</h3>
+<p class="pr-sub">El mayor problema suele ser el infraseguro: mercadería y mejoras que crecieron y la suma no.</p>
+<ul>
+<li>Hacé un inventario valorizado a precio de reposición y revisalo por temporada.</li>
+<li>Guardá fotos, facturas y copias fuera del local.</li>
+<li>Declará la actividad real: ampliaciones, depósito o un rubro nuevo cambian el riesgo.</li>
+<li>Cumplí las medidas de seguridad que pide la póliza (alarma, rejas, cierres) y dejá registro.</li>
+<li>Revisá la instalación eléctrica con un matriculado y no apiles mercadería sobre tableros.</li>
+<li>Controlá la responsabilidad civil por clientes dentro del local y por la vereda.</li>
+</ul>
+<div class="pr-q"><span>Preguntate</span>Si mañana no podés abrir, ¿cuántos días aguantás?</div>
+</article>
+<article class="pr-card">
+<div class="pr-tag">PyMEs</div>
+<h3>Logística, industria y servicios</h3>
+<p class="pr-sub">Acá el riesgo está en los procesos y en lo que depende de terceros, no solo en el inmueble.</p>
+<ul>
+<li>Mapeá los procesos críticos: qué se frena si falla una máquina, un proveedor o un sistema.</li>
+<li>Revisá cobertura de rotura de maquinaria, daño eléctrico y cese de actividad, con sumas por escenario.</li>
+<li>Dejá por escrito quién asegura la carga y declará su valor antes de despachar.</li>
+<li>Exigí certificados de seguro a proveedores y contratistas, y revisá las cláusulas de responsabilidad de tus contratos.</li>
+<li>Resguardá información con copias desconectadas y doble factor, y verificá por otro canal cualquier cambio de cuenta de pago.</li>
+<li>Documentá procesos y definí quién reemplaza a las personas clave.</li>
+</ul>
+<div class="pr-q"><span>Preguntate</span>¿Qué parte de tu operación depende de una sola persona o de un solo proveedor?</div>
+</article>
+</div>
+<div class="hora">
+<h3>Si ocurre un siniestro: la primera hora</h3>
+<p>Lo que se hace al principio define cómo se paga después. Esto vale para cualquiera de los tres casos.</p>
+<ol>
+<li>Cuidá a las personas y evitá que el daño crezca.</li>
+<li>No tires ni repares nada hasta que lo vea la aseguradora o el liquidador.</li>
+<li>Sacá fotos y videos del lugar, de los daños y de las causas posibles.</li>
+<li>Denunciá a la aseguradora y avisame: la ley fija 3 días desde que lo conocés.</li>
+<li>Si fue un robo, hacé la denuncia policial antes de pedir nada.</li>
+<li>No reconozcas responsabilidad ni acuerdes con un tercero sin consultar.</li>
+</ol>
+<p class="norma">Fuente: <a href="https://www.argentina.gob.ar/normativa/nacional/39520/texto" target="_blank" rel="noopener">Ley 17.418 de Seguros</a>, arts. 46 y 47 (denuncia del siniestro y sanción por demora); Código Civil y Comercial, art. 2067, inc. h (seguro integral de consorcios).</p>
+</div>
 </section>
 
 <!-- GALERÍA -->
