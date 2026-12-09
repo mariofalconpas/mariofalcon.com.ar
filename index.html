@@ -410,6 +410,31 @@ transition: opacity .15s, transform .15s;
 .form-alt a { color: var(--gold); font-weight: 700; }
 a:focus-visible, button:focus-visible, input:focus-visible, select:focus-visible, textarea:focus-visible { outline: 2px solid var(--gold); outline-offset: 2px; }
 
+
+/* ── MIRADA + TEMAS ── */
+.mirada { padding: 80px 28px 0; max-width: 900px; }
+.mirada h2, .temas h2 { font-size: clamp(24px,5vw,32px); font-weight: 900; letter-spacing: -.8px; line-height: 1.15; margin-bottom: 18px; }
+.mirada > p, .temas > p { font-size: 17px; line-height: 1.65; color: rgba(255,255,255,.7); margin-bottom: 28px; max-width: 640px; }
+.mirada > h3 { font-size: 19px; font-weight: 800; margin: 36px 0 14px; }
+.temas { padding: 0 28px 80px; max-width: 900px; }
+details { border-top: 1px solid var(--border); }
+details:last-of-type { border-bottom: 1px solid var(--border); }
+summary { cursor: pointer; padding: 22px 0; list-style: none; display: grid; grid-template-columns: 1fr 24px; gap: 12px; align-items: center; }
+summary::-webkit-details-marker { display: none; }
+summary::after { content: '+'; color: var(--gold); font-size: 26px; text-align: right; }
+details[open] summary::after { content: '–'; }
+summary small { display: block; font-family: 'Red Hat Mono', monospace; font-size: 12px; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin-bottom: 6px; }
+summary strong { font-size: 19px; line-height: 1.3; }
+summary:focus-visible { outline: 2px solid var(--gold); }
+.tema-body { padding: 0 0 26px; }
+.tema-body h4 { font-size: 14px; font-family: 'Red Hat Mono', monospace; letter-spacing: 1.5px; text-transform: uppercase; color: var(--gold); margin: 18px 0 8px; }
+.tema-body p, .tema-body li { font-size: 16px; line-height: 1.65; color: rgba(255,255,255,.8); }
+.tema-body ul { padding-left: 20px; }
+.tema-body li { margin-bottom: 6px; }
+.tema-body a, .norma a { color: var(--gold); }
+.norma { font-size: 13px !important; color: rgba(255,255,255,.45) !important; margin-top: 16px; }
+@media (min-width: 960px) { .mirada, .temas { margin-left: auto; margin-right: auto; } }
+
 /* ── RESPONSIVE ── */
 @media (max-width: 500px) {
 .casos-grid { grid-template-columns: 1fr; }
@@ -444,7 +469,7 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 </p>
 <div class="hero-ctas">
 <a href="#contacto" class="cta-main">Pedir revisión técnica</a>
-<a href="#casos" class="cta-ghost">Ver lo que hago ↓</a>
+<a href="#temas" class="cta-ghost">¿Qué puede pasarte? ↓</a>
 </div>
 </section>
 
@@ -462,7 +487,7 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 <div class="caso">
 <div class="caso-num">02</div>
 <h3>Comercios minoristas</h3>
-<p>Integral de comercio: edificio, contenido, robo y RC frente a clientes. Analizo tu actividad concreta para no pagar coberturas que no usás ni quedar con sumas bajas.</p>
+<p>Integral de comercio: inmueble, contenido, robo y RC frente a clientes. Analizo tu actividad concreta para no pagar coberturas que no usás ni quedar con sumas bajas.</p>
 </div>
 
 <div class="caso">
@@ -486,6 +511,27 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 <blockquote>"La póliza es la consecuencia del análisis. No al revés."</blockquote>
 <p>Muchas pólizas se renuevan año tras año sin que nadie vuelva a mirar el riesgo. Mi trabajo empieza antes: recorro tus instalaciones, entiendo tu actividad y diseño la cobertura desde ahí.</p>
 </div>
+
+<!-- NUEVA MIRADA -->
+<section class="mirada" id="mirada">
+<div class="casos-label">Otra forma de analizar el riesgo</div>
+<h2>Empiezo por el siniestro,<br>no por la póliza.</h2>
+<p>Antes de hablar de coberturas, planteo qué pasaría si el hecho ocurriera hoy. Si alguna de estas cinco preguntas no tiene respuesta, ahí está el trabajo.</p>
+<div class="pasos">
+<div class="paso"><div class="paso-n">01</div><div><h3>¿Qué puede pasar?</h3><p>El escenario concreto en tu consorcio, tu local o tu planta, no el nombre de un ramo.</p></div></div>
+<div class="paso"><div class="paso-n">02</div><div><h3>¿Quién responde?</h3><p>Propietario, consorcio, empresa, instalador, transportista o proveedor.</p></div></div>
+<div class="paso"><div class="paso-n">03</div><div><h3>¿Con qué póliza?</h3><p>Cuál se activa, si concurren varias y qué cargas tiene que haber cumplido el asegurado.</p></div></div>
+<div class="paso"><div class="paso-n">04</div><div><h3>¿Hasta qué suma?</h3><p>La responsabilidad puede superar la suma asegurada. La diferencia queda en tu patrimonio.</p></div></div>
+<div class="paso"><div class="paso-n">05</div><div><h3>¿Qué queda sin cubrir?</h3><p>Y qué se hace con eso: prevenir, retener o transferir.</p></div></div>
+</div>
+<h3>Tener póliza no es lo mismo que estar cubierto</h3>
+<div class="casos-grid">
+<div class="caso"><div class="caso-num">VACÍO</div><p>No se contrató la cobertura, no hay producto o el riesgo está excluido.</p></div>
+<div class="caso"><div class="caso-num">INSUFICIENCIA</div><p>La póliza responde, pero la suma no alcanza.</p></div>
+<div class="caso"><div class="caso-num">PÉRDIDA DE COBERTURA</div><p>La póliza existe, pero no responde porque no se cumplió una carga.</p></div>
+<div class="caso"><div class="caso-num">PRUEBA</div><p>No se puede acreditar el origen del daño o lo que se perdió.</p></div>
+</div>
+</section>
 
 <!-- MÉTODO -->
 <section class="metodo" id="metodo">
@@ -524,24 +570,149 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 </div>
 </section>
 
+<!-- TEMAS -->
+<section class="temas" id="temas">
+<div class="casos-label">Temas asegurables y buenas prácticas</div>
+<h2>¿Qué te preocupa?</h2>
+<p>Elegí el problema. En cada uno vas a encontrar qué reviso y qué podés hacer hoy.</p>
+<details>
+<summary><span><small>Sumas aseguradas</small><strong>Si hoy se incendia, ¿alcanza para volver a levantarlo?</strong></span></summary>
+<div class="tema-body">
+<p>Con inflación, una suma que era razonable al contratar puede quedar muy por debajo del costo de reposición. El problema aparece recién al liquidar.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>Que la suma refleje el valor asegurable y cómo está pactada la medida de la prestación. Si el valor asegurado es inferior al asegurable, la indemnización se reduce en proporción, salvo pacto en contrario.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Valuar inmueble, maquinaria y existencias por separado.</li><li>Revisar las sumas durante la vigencia, no solo en la renovación.</li><li>Guardar inventario, fotos y comprobantes fuera del local.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿Cuándo fue la última vez que alguien calculó el valor de reposición?</strong></p>
+<p class="norma">Fuente: <a href="https://www.argentina.gob.ar/normativa/nacional/39520/texto" target="_blank" rel="noopener">Ley 17.418 de Seguros</a>, art. 65.</p>
+</div>
+</details>
+<details>
+<summary><span><small>Consorcios</small><strong>Si el daño arranca en un espacio común, ¿quién paga?</strong></span></summary>
+<div class="tema-body">
+<p>El seguro integral del consorcio es obligatorio, pero la norma no fija una suma mínima. Cumplir con contratarlo no garantiza que alcance.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>Incendio y responsabilidad civil con sumas por escenario, ascensores, cocheras, daños entre unidades y a terceros, y trabajos de contratistas.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Informar por escrito a la aseguradora cada cambio de uso o instalación.</li><li>Pedir a los contratistas constancia vigente de sus seguros antes de que ingresen.</li><li>Llevar a la asamblea las sumas y sus límites, no solo el precio.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿La asamblea sabe qué parte del riesgo está reteniendo?</strong></p>
+<p class="norma">Fuente: Código Civil y Comercial, art. 2067, inc. h.</p>
+</div>
+</details>
+<details>
+<summary><span><small>Movilidad eléctrica y baterías</small><strong>¿Dónde se cargan las baterías y quién respondería si fallan?</strong></span></summary>
+<div class="tema-body">
+<p>Autos, monopatines, bicicletas, herramientas, UPS y autoelevadores. Un incendio de batería puede ser más severo y reactivarse después de controlado.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>De quién es el cargador, qué póliza cubre el equipo y si la responsabilidad civil está contratada en forma expresa. En micromovilidad, revisar si el uso comercial o de reparto está excluido.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Instalación hecha por un electricista matriculado, con circuito y protecciones propios.</li><li>Informar el cargador por escrito a la aseguradora y pedir respuesta escrita.</li><li>Ante un incendio: evacuar, aislar y avisar a bomberos que hay baterías.</li><li>No cargar equipos en pasillos, palieres ni salidas de emergencia.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿Tu aseguradora sabe que existe ese cargador?</strong></p>
+<p class="norma"><a href="notas/baterias-litio.html">Leé la nota sobre baterías de litio →</a></p>
+</div>
+</details>
+<details>
+<summary><span><small>Energía solar</small><strong>Instalaste paneles: ¿los sumaste a la póliza?</strong></span></summary>
+<div class="tema-body">
+<p>Un equipo fotovoltaico cambia el valor a reponer, la instalación eléctrica y la exposición a granizo, viento e incendio.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>Si los equipos están declarados y con qué suma, qué eventos cubren, daño eléctrico, responsabilidad frente a terceros y qué pasa con el montaje.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Trabajar con un instalador calificado y conservar la documentación.</li><li>Avisar a la aseguradora antes de instalar.</li><li>Prever mantenimiento y revisión de anclajes, cableado e inversor.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>Si el granizo rompe los paneles mañana, ¿qué póliza responde?</strong></p>
+<p class="norma">Referencia: <a href="https://www.argentina.gob.ar/node/369480" target="_blank" rel="noopener">régimen de Generación Distribuida, Ley 27.424</a>.</p>
+</div>
+</details>
+<details>
+<summary><span><small>Ciberriesgo</small><strong>Si mañana no podés entrar a tus sistemas, ¿cómo seguís operando?</strong></span></summary>
+<div class="tema-body">
+<p>Cobros, facturación, expensas, bases de clientes y proveedores. El daño puede ser propio y también frente a terceros.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>La diferencia entre una póliza Cyber y una de Crime (fraude), qué dicen las pólizas patrimoniales y de responsabilidad civil sobre eventos informáticos, y las exclusiones de guerra y operación cibernética.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Copias de respaldo desconectadas y con prueba de recuperación.</li><li>Doble factor de autenticación en correo y banca.</li><li>Confirmar por un segundo canal todo cambio de cuenta bancaria de un proveedor.</li><li>Tener escrito a quién llamar en las primeras horas.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿Cuántos días aguanta tu operación sin sistemas?</strong></p>
+<p class="norma">Si tratás datos personales, la Ley 25.326, art. 9, exige medidas para protegerlos.</p>
+</div>
+</details>
+<details>
+<summary><span><small>Transporte de mercaderías</small><strong>Tu carga viaja: ¿sabés quién la tiene que asegurar?</strong></span></summary>
+<div class="tema-body">
+<p>Muchas empresas dan por hecho que el seguro lo tiene la otra parte. El día del siniestro se descubre que no.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>En el contrato de transporte automotor, el seguro de la carga lo contrata el remitente o consignatario; si la carga no está asegurada así, lo contrata el transportista con cargo al dador. Además: exclusiones como demora, vicio propio, embalaje insuficiente y merma.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Dejar por escrito quién asegura y entregar el certificado antes de cargar.</li><li>Declarar el valor de la mercadería.</li><li>Elegir póliza flotante o por viaje según la frecuencia de envíos.</li><li>Ante un daño: dejar constancia en el remito, sacar fotos y no disponer de la carga hasta la verificación.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿Leíste las exclusiones o solo la suma?</strong></p>
+<p class="norma">Fuente: <a href="https://www.argentina.gob.ar/normativa/nacional/37871/actualizacion" target="_blank" rel="noopener">Ley 24.653</a>, art. 10. El transporte internacional o marítimo tiene sus propias reglas.</p>
+</div>
+</details>
+<details>
+<summary><span><small>Vehículos y flota</small><strong>Un choque con lesiones: ¿hasta dónde llega tu cobertura?</strong></span></summary>
+<div class="tema-body">
+<p>La póliza responde hasta la suma asegurada. Con varios damnificados, esa suma se reparte y el excedente puede reclamarse al responsable.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>Suma de responsabilidad civil, franquicias, uso declarado, conductores y cómo se reparten los gastos de defensa cuando el reclamo supera la suma.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Denunciar el siniestro dentro de los tres días de conocerlo.</li><li>No reconocer responsabilidad ni acordar sin intervención de la aseguradora.</li><li>Juntar fotos, datos de testigos y constancias en el momento.</li><li>Declarar el uso real de cada unidad.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>Quien maneja tus vehículos, ¿sabe qué hacer en la primera hora?</strong></p>
+<p class="norma">Fuente: <a href="https://www.argentina.gob.ar/normativa/nacional/39520/texto" target="_blank" rel="noopener">Ley 17.418 de Seguros</a>, arts. 46, 47, 111, 118 y 119.</p>
+</div>
+</details>
+<details>
+<summary><span><small>Continuidad del negocio</small><strong>Si se para tu máquina o tu local, ¿cuánto aguantás?</strong></span></summary>
+<div class="tema-body">
+<p>Reparar el daño es una parte. La otra es la facturación que no entra mientras los gastos siguen.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>Incendio, rotura de maquinaria y pérdida de beneficios analizados juntos, con un período de indemnización acorde al tiempo real de reposición.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Identificar la máquina, el insumo o el proveedor que frena todo.</li><li>Estimar el impacto de 15, 30 y 90 días de parada.</li><li>Mantenimiento preventivo y termografía de tableros.</li><li>Tener un plan alternativo probado.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿Cuánto tardarías en reponer tu equipo crítico?</strong></p>
+
+</div>
+</details>
+<details>
+<summary><span><small>Personas clave</small><strong>Si falta un socio o la persona que sabe todo, ¿la empresa sigue?</strong></span></summary>
+<div class="tema-body">
+<p>En muchas PyMEs y comercios la continuidad depende de dos o tres personas. Ese riesgo casi nunca figura en el relevamiento.</p>
+<h4>Qué miro en la cobertura</h4>
+<p>Coberturas de vida y salud para socios y personas clave, quién es el beneficiario y para qué se usaría el capital.</p>
+<h4>Buenas prácticas</h4>
+<ul><li>Identificar funciones sin reemplazo.</li><li>Documentar claves, procesos y contactos.</li><li>Acordar entre socios qué pasa si uno no puede seguir.</li></ul>
+<h4>Preguntate</h4>
+<p><strong>¿Hay alguien que pueda hacer tu trabajo la semana que viene?</strong></p>
+
+</div>
+</details>
+<p class="norma">Contenido informativo. El alcance de cada cobertura depende de las condiciones de la póliza contratada.</p>
+</section>
+
 <!-- GALERÍA -->
 <section class="galeria" id="trabajos">
 <div class="galeria-label">Lo que hago</div>
-<h2>Trabajos, investigación<br>y comunidad.</h2>
+<h2>Casos de trabajo.</h2>
 <div class="gal-grid">
 
 <div class="gal-item">
 <div class="gal-visual" aria-hidden="true"><i style="height:40%"></i><i class="hl" style="height:95%"></i><i style="height:40%"></i><i class="hl" style="height:70%"></i></div>
 <span class="gal-tipo">Caso</span>
 <h3>Infraseguro detectado en un comercio</h3>
-<p>Comercio de 67 m² en Bella Vista: la suma de Incendio Edificio no reflejaba el valor real. La corregí antes de que ocurriera un siniestro.</p>
+<p>Comercio de 67 m² en Bella Vista: la suma de incendio del inmueble no reflejaba el valor real. La corregí antes de que ocurriera un siniestro.</p>
 </div>
 
 <div class="gal-item">
 <div class="gal-visual" aria-hidden="true"><i style="height:30%"></i><i style="height:50%"></i><i style="height:70%"></i><i class="hl" style="height:95%"></i></div>
 <span class="gal-tipo">Caso</span>
 <h3>Actualización trimestral en un consorcio</h3>
-<p>Consorcio de 28 unidades en San Miguel: actualización trimestral de la suma de Incendio Edificio, para que la cobertura acompañe la inflación hasta alcanzar el valor de reconstrucción.</p>
+<p>Consorcio de 28 unidades en San Miguel: actualización trimestral de la suma de incendio, para que la cobertura acompañe la inflación hasta alcanzar el valor de reconstrucción.</p>
 </div>
 
 <div class="gal-item">
@@ -552,32 +723,19 @@ Me especializo en el análisis de riesgos de consorcios, comercios y PyMEs de lo
 </div>
 
 <a class="gal-item" href="https://consorcios.mariofalcon.com.ar" target="_blank" rel="noopener">
-<span class="gal-tipo">Investigación</span>
+<span class="gal-tipo">Guía</span>
 <h3>Carga de vehículos eléctricos en consorcios</h3>
 <p>Qué riesgos genera la infraestructura de carga en cocheras y qué cubre (y qué no) la póliza del consorcio.</p>
 <span class="gal-link">Ver la guía ↗</span>
 </a>
 
-<div class="gal-item">
-<span class="gal-tipo">Investigación</span>
-<h3>Think Tank Alumni CAES–AAPAS</h3>
-<p>Integro el equipo que investiga riesgos emergentes del mercado asegurador argentino: electromovilidad, micromovilidad e infraestructura de carga. Participé de la Jornada Internacional de Gestión de Riesgos en Movilidad Eléctrica (UCA).</p>
-</div>
-
-<div class="gal-item">
-<span class="gal-tipo">Comunidad</span>
-<h3>Coordinación Alumni AAPAS 2026</h3>
-<p>Co-coordino la comunidad de Analistas de Riesgos PAS de la Asociación Argentina de Productores Asesores de Seguros: encuentros mensuales, formación continua y vinculación institucional.</p>
-</div>
-
 </div>
 </section>
 
-<!-- NOTAS ALUMNI -->
+<!-- NOTAS -->
 <section class="galeria" id="notas">
-<div class="galeria-label">Charlas y aprendizajes</div>
-<h2>Lo que me dejan las charlas<br>con especialistas, explicado simple.</h2>
-<p class="contacto-sub" style="max-width:640px">Participo todos los meses de charlas del Think Tank Alumni (Comunidad de Analistas de Riesgos PAS de AAPAS). Acá comparto lo que me llevo de cada una, sin tecnicismos.</p>
+<div class="galeria-label">Notas</div>
+<h2>Riesgos explicados<br>sin vueltas.</h2>
 <div class="gal-grid">
 
 <a class="gal-item" href="notas/baterias-litio.html">
